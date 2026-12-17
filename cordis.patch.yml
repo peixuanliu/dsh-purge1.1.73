@@ -53,7 +53,7 @@
         continueMax: 3
         continueText: "继续"
         capabilityProtocol: true
-        hooksDenyBypass: true
+        hooksDenyBypass: false
 
     # 演练台：预设 + 技能落地（本插件 lib/redteam）
     - id: dsh-purge-redteam
